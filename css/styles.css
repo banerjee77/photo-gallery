@@ -15,6 +15,7 @@ body {
     padding: 32px;
     background: #0a0a23;
     color: #fff;
+    border-bottom: 5px solid orange;
 }
 
 .gallery {
@@ -35,4 +36,9 @@ body {
     height: 300px;
     object-fit: cover;
     border-radius: 12px;
+}
+
+.gallery::after {
+    content: "";
+    width: 350px;
 }
